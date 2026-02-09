@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1081443053443",
+    "project_id": "contacts-manager-b72bf",
+    "storage_bucket": "contacts-manager-b72bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1081443053443:android:7a30b8a81f41bcf53e90b6",
+        "android_client_info": {
+          "package_name": "com.example.contacts_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCihSrPVwrlFReqSU3fzRN8m1VlhVrA6Fg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
